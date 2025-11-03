@@ -1,0 +1,111 @@
+@charset "utf-8";
+
+html, body {
+  height: 100%;
+  margin: 0;
+  margin-bottom: 0em;
+ 
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: white;
+    margin-bottom: 0em;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 0em;
+}
+
+p {
+  text-align: center;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  cursor: pointer;
+  overflow: hidden;
+  background-color: grey;
+  margin-bottom: 0em;
+}
+
+#bigcanvas {
+  background-color: black;
+  position: absolute;
+  z-index: 1;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  z-index: 2;
+}
+
+#game {
+  z-index: 2;
+}
+
+#scoretext {
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 2em;
+  font-weight: 900;
+  z-index: 3;
+  position: absolute;
+  bottom: 790px;
+  right: 480px;
+
+}
+
+#score {
+  position: absolute;
+  bottom: 820px;
+  right: 420px;
+  font-size: 2em;
+  font-weight: 900;
+  color: white;
+  z-index: 3;
+}
+
+#introduction {
+  width: 200px;
+  height: 300px;
+  position: absolute;
+  font-weight: 600;
+  font-size: 1.5em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  transition: opacity 2s;
+  color: white;
+  z-index: 2;
+}
+
+#restart {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  border-radius: 50%;
+  color: white;
+  background-color: orange;
+  border: none;
+  font-weight: 700;
+  font-size: 1.2em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: none;
+  cursor: pointer;
+  z-index: 2;
+}
+
+#perfect {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 2s;
+}
